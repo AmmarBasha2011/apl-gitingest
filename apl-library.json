@@ -1,20 +1,20 @@
 {
-  "name": "gitingest",
-  "package": "gitingest",
-  "version": "1.0.0",
-  "title": "مكتبة gitingest — مكتبة gitingest للغة APL للغة APL",
-  "description": "مكتبة gitingest للغة APL. كلمات عربية للغة APL تلف حزمة gitingest.",
-  "entry": "gitingest_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gitingest"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gitingest"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gitingest"
+ "name": "gitingest",
+ "package": "gitingest",
+ "version": "1.0.0",
+ "title": "مكتبة gitingest للغة APL",
+ "description": "مكتبة gitingest للغة APL. كلمات عربية للغة APL تلف حزمة gitingest.",
+ "entry": "gitingest_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gitingest"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gitingest"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gitingest"
 }
