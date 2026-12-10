@@ -3,7 +3,7 @@
  "package": "gitingest",
  "version": "1.0.0",
  "title": "مكتبة gitingest للغة APL",
- "description": "مكتبة gitingest للغة APL. كلمات عربية للغة APL تلف حزمة gitingest.",
+ "description": "تحويل قواعد الشيفرة إلى نص للنماذج بأسماء عربية: تنسيق الشجرة وإحصاءات الملفات.",
  "entry": "gitingest_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
